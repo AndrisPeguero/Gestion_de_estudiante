@@ -1,0 +1,15 @@
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.AssemblyInfoInputs.cache
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.AssemblyInfo.cs
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.csproj.CoreCompileInputs.cache
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.sourcelink.json
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\bin\Debug\net8.0\Gestion_de_estudiante.exe
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\bin\Debug\net8.0\Gestion_de_estudiante.deps.json
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\bin\Debug\net8.0\Gestion_de_estudiante.runtimeconfig.json
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\bin\Debug\net8.0\Gestion_de_estudiante.dll
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\bin\Debug\net8.0\Gestion_de_estudiante.pdb
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.dll
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\refint\Gestion_de_estudiante.dll
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.pdb
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\Gestion_de_estudiante.genruntimeconfig.cache
+C:\Users\yojai\Desktop\Gestion de estudiante\Gestion_de_estudiante\obj\Debug\net8.0\ref\Gestion_de_estudiante.dll

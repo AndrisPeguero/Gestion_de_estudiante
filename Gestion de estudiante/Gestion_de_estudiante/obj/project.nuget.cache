@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "q2SCwyS0LGA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\yojai\\Desktop\\Gestion de estudiante\\Gestion_de_estudiante\\Gestion_de_estudiante.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\yojai\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.20\\microsoft.windowsdesktop.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\yojai\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.20\\microsoft.netcore.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\yojai\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.20\\microsoft.aspnetcore.app.ref.8.0.20.nupkg.sha512",
+    "C:\\Users\\yojai\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.20\\microsoft.netcore.app.host.win-x64.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}
